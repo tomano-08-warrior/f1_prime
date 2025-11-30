@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "f1-prime"
+version = "0.0.1"
+description = "F1_prime — silnik Analizy Widmowej Geometrii Liczb Pierwszych (AWGLP)"
+authors = [
+  { name = "Paweł Tomanek", email = "paweltomanek08@gmail.com" }
+]
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+  "numpy>=1.26",
+  "matplotlib>=3.8",
+  "pydantic>=2.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0",
+  "black",
+  "ruff",
+  "mypy",
+]
+
+[tool.setuptools]
+packages = ["f1_prime"]
