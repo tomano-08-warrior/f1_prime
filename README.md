@@ -1,3 +1,14 @@
+## Status projektu
+
+Repozytorium jest na etapie **szkieletu (scaffolding)**: struktura pakietu, moduły, formaty danych i testy bazowe.
+Aktualnie zaimplementowane są głównie operacje na gapach (Δ, Δ²) oraz placeholdery metryk AWGLP.
+
+Kolejne kamienie milowe obejmują:
+- obliczenia metryk lokalnych (mean/var/entropy/momentum) + walidacja na danych,
+- moduł „spectral” (FFT / periodogram / autokorelacja) dla okien Δ,
+- definicje i lematy w docs + linki do literatury,
+- eksperymenty numeryczne i raporty wyników.
+
 # F1_prime — silnik Analizy Widmowej Geometrii Liczb Pierwszych (AWGLP)
 
 F1_prime to silnik do badania liczb pierwszych w duchu **Analizy Widmowej Geometrii Liczb Pierwszych (AWGLP)**.
@@ -22,3 +33,6 @@ Repozytorium podzielone jest na warstwy:
 - `f1_prime.utils` — narzędzia pomocnicze.
 
 Dokumentacja teoretyczna (Manifest, Aksjomaty, Metateoria) znajduje się w katalogu `docs/`.
+
+
+
